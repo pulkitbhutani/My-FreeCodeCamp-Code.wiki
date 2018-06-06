@@ -4,6 +4,6 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 
 ##  Javascript Algorithms And Data Structures Certification
 ### Basic JavaScript
-1.[Lesson Review: Counting Cards](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Lesson-Review-Counting-Cards)
+1. [Lesson Review: Counting Cards](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Lesson-Review-Counting-Cards)
 
-2.[JavaScript Objects](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Review-:-Build-JavaScript-Objects)
+2. [JavaScript Objects](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Review-:-Build-JavaScript-Objects)
