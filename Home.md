@@ -1,0 +1,6 @@
+# Welcome
+
+This is a wiki kum journal for my work on freecodecamp. Since there are new challenges and certifications as of 6th June, I am going to daily update my progress here, which would hopefully help you guys.
+
+##  Javascript Algorithms And Data Structures Certification
+### Basic JavaScript
