@@ -7,3 +7,5 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 1. [Lesson Review: Counting Cards](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Lesson-Review-Counting-Cards)
 
 2. [JavaScript Objects](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Review-:-Build-JavaScript-Objects)
+
+3.[Manipulating Complex Objects](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Code-review-:-Manipulating-Complex-Objects)
