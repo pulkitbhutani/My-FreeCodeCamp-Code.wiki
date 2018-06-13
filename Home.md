@@ -9,3 +9,5 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 2. [JavaScript Objects](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Review-:-Build-JavaScript-Objects)
 
 3. [Manipulating Complex Objects](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Code-review-:-Manipulating-Complex-Objects)
+
+4. [Accessing Nested Objects](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Code-Review:-Accessing-Nested-Objects)
