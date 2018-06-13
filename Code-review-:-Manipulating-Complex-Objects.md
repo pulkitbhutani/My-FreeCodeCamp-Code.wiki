@@ -1,4 +1,4 @@
-'''javascript
+```javascript
 var myMusic = [
   {
     "artist": "Billy Joel",
@@ -24,4 +24,4 @@ var myMusic = [
 "gold": true
 }
 ];
-'''
+```
