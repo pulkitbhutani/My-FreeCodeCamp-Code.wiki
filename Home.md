@@ -25,3 +25,5 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 2. [Compare Scopes of the var and let Keywords](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Compare-Scopes-of-the-var-and-let-Keywords)
 
 3. [Declare a Read-Only Variable with the const Keyword](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Declare-a-Read-Only-Variable-with-the-const-Keyword)
+
+4. [Mutate an Array Declared with const](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Mutate-an-Array-Declared-with-const)
