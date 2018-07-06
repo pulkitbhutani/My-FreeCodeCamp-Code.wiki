@@ -17,3 +17,5 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 6. [Profile-Lookup](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Basic-JavaScript:-Profile-Lookup)
 
 7. [Generate Random Whole Numbers within a Range](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Basic-Javascript-:-Generate-Random-Whole-Numbers-within-a-Range)
+
+### ES6
