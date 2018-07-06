@@ -31,3 +31,5 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 5. [Prevent Object Mutation](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Prevent-Object-Mutation)
 
 6. [Use Arrow Functions to Write Concise Anonymous Functions](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Use-Arrow-Functions-to-Write-Concise-Anonymous-Functions)
+
+7. [Write Arrow Functions with Parameters](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Write-Arrow-Functions-with-Parameters)
