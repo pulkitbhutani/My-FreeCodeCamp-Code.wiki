@@ -20,4 +20,4 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 
 ### ES6
 
-8.[Explore Differences Between the var and let Keywords](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Explore-Differences-Between-the-var-and-let-Keywords)
+1. [Explore Differences Between the var and let Keywords](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Explore-Differences-Between-the-var-and-let-Keywords)
