@@ -19,3 +19,5 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 7. [Generate Random Whole Numbers within a Range](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Basic-Javascript-:-Generate-Random-Whole-Numbers-within-a-Range)
 
 ### ES6
+
+8.[Explore Differences Between the var and let Keywords](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Explore-Differences-Between-the-var-and-let-Keywords)
