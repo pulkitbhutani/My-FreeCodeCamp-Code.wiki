@@ -27,3 +27,4 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 3. [Declare a Read-Only Variable with the const Keyword](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Declare-a-Read-Only-Variable-with-the-const-Keyword)
 
 4. [Mutate an Array Declared with const](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Mutate-an-Array-Declared-with-const)
+5. [Prevent Object Mutation](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Prevent-Object-Mutation)
