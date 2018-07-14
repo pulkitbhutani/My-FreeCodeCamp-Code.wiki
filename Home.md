@@ -37,3 +37,5 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 8. [Write Higher Order Arrow Functions](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Write-Higher-Order-Arrow-Functions)
 
 9. [Use the Rest Operator with Function Parameters](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Use-the-Rest-Operator-with-Function-Parameters)
+
+10. [Use Destructuring Assignment to Assign Variables from Nested Objects](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Use-Destructuring-Assignment-to-Assign-Variables-from-Nested-Objects)
