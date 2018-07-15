@@ -40,4 +40,6 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 
 10. [Use Destructuring Assignment to Assign Variables from Nested Objects](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Use-Destructuring-Assignment-to-Assign-Variables-from-Nested-Objects)
 
-11. [Use class Syntax to Define a Constructor Function](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Use-class-Syntax-to-Define-a-Constructor-Function)
+11. [Use Destructuring Assignment to Assign Variables from Arrays](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Use-Destructuring-Assignment-to-Assign-Variables-from-Arrays)
+
+12. [Use class Syntax to Define a Constructor Function](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Use-class-Syntax-to-Define-a-Constructor-Function)
