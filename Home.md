@@ -42,4 +42,8 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 
 11. [Use Destructuring Assignment to Assign Variables from Arrays](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Use-Destructuring-Assignment-to-Assign-Variables-from-Arrays)
 
-12. [Use class Syntax to Define a Constructor Function](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Use-class-Syntax-to-Define-a-Constructor-Function)
+12. [Use Destructuring Assignment with the Rest Operator to Reassign Array Elements](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Use-Destructuring-Assignment-with-the-Rest-Operator-to-Reassign-Array-Elements)
+
+13. [Use class Syntax to Define a Constructor Function](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Use-class-Syntax-to-Define-a-Constructor-Function)
+
+
