@@ -46,4 +46,4 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 
 13. [Use class Syntax to Define a Constructor Function](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Use-class-Syntax-to-Define-a-Constructor-Function)
 
-
+14. [Use getters and setters to Control Access to an Object](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/ES6:-Use-getters-and-setters-to-Control-Access-to-an-Object)
