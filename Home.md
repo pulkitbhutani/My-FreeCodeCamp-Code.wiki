@@ -50,3 +50,4 @@ This is a wiki kum journal for my work on freecodecamp. Since there are new chal
 
 ###  Functional Programming
 
+1. [Use the filter Method to Extract Data from an Array](https://github.com/pulkitbhutani/My-FreeCodeCamp-Code/wiki/Functional-Programming:-Use-the-filter-Method-to-Extract-Data-from-an-Array)
